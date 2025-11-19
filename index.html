@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C-UAS Security: FIFA World Cup 2026 Bay Area</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-dark': '#073B4C',
+                        'primary-blue': '#118AB2',
+                        'accent-green': '#06D6A0',
+                        'accent-yellow': '#FFD166',
+                        'accent-red': '#FF6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-100 text-primary-dark">
+
+    <header class="bg-primary-dark text-white p-8 rounded-b-lg shadow-lg">
+        <div class="container mx-auto max-w-6xl">
+            <h1 class="text-4xl md:text-5xl font-bold mb-2">C-UAS Security Analysis</h1>
+            <h2 class="text-2xl md:text-3xl font-light text-primary-blue">FIFA World Cup 2026: San Francisco Bay Area</h2>
+        </div>
+    </header>
+
+    <main class="container mx-auto max-w-6xl p-4 md:p-8">
+
+        <section id="overview" class="mb-12">
+            <p class="text-lg text-gray-700 mb-6 max-w-4xl">
+                The 2026 FIFA World Cup designates the San Francisco Bay Area as a host region, presenting a significant and complex security challenge. With millions of visitors expected, the event's distributed footprint—spanning stadiums, fan zones, and team sites—creates a wide area of operations. This analysis focuses on the specific threat of Unmanned Aerial Systems (UAS) and the necessary Counter-UAS (C-UAS) posture required.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow-md text-center border-l-4 border-accent-yellow">
+                    <div class="text-5xl font-bold text-primary-blue">1</div>
+                    <div class="text-xl font-semibold mt-2">Primary Venue</div>
+                    <div class="text-gray-600">(Levi's Stadium)</div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center border-l-4 border-accent-green">
+                    <div class="text-5xl font-bold text-primary-blue">6</div>
+                    <div class="text-xl font-semibold mt-2">Total Matches</div>
+                    <div class="text-gray-600">(Group Stage & R32)</div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center border-l-4 border-accent-red">
+                    <div class="text-5xl font-bold text-primary-blue">~70k</div>
+                    <div class="text-xl font-semibold mt-2">Venue Capacity</div>
+                    <div class="text-gray-600">(Est. Max)</div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md text-center border-l-4 border-primary-blue">
+                    <div class="text-5xl font-bold text-primary-blue">1M+</div>
+                    <div class="text-xl font-semibold mt-2">Regional Visitors</div>
+                    <div class="text-gray-600">(Projected)</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="footprint" class="mb-12">
+            <h3 class="text-3xl font-bold mb-4 border-b-2 border-primary-blue pb-2">Event Operational Footprint</h3>
+            <p class="text-lg text-gray-700 mb-6 max-w-4xl">
+                The C-UAS security perimeter must extend far beyond the stadium. The distributed nature of the event creates multiple, simultaneous high-value targets. Fan festivals represent large, open-air gatherings, while team base camps require 24/7 airspace monitoring to protect athletes and ensure operational secrecy.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md flex flex-col justify-between">
+                    <div>
+                        <h4 class="text-2xl font-semibold mb-4 text-primary-blue">Key Security Zones</h4>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <span class="text-2xl mr-3">🏟️</span>
+                                <div>
+                                    <h5 class="font-bold text-lg">Primary Match Venue</h5>
+                                    <p class="text-gray-600">Levi's Stadium, Santa Clara. Represents the most concentrated C-UAS target during match times.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-2xl mr-3">🎉</span>
+                                <div>
+                                    <h5 class="font-bold text-lg">Major Fan Festivals</h5>
+                                    <p class="text-gray-600">Likely sites in San Francisco (e.g., Civic Center, Pier 39) and San Jose (e.g., Discovery Meadow). Soft targets with high crowd density.</p>
+                                </div>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-2xl mr-3">🛡️</span>
+                                <div>
+                                    <h5 class="font-bold text-lg">Athlete Base Camps</h5>
+                                    <p class="text-gray-600">Locations like Stanford University or San Jose State. Require persistent surveillance to prevent unauthorized monitoring or harassment.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h4 class="text-2xl font-semibold mb-4 text-primary-blue">Estimated Crowd Density by Zone</h4>
+                    <p class="text-gray-700 mb-4">
+                        This chart illustrates the comparative crowd sizes that C-UAS planners must account for. While the stadium has the highest peak density, fan festivals represent a sustained, large-scale security operation.
+                    </p>
+                    <div class="chart-container">
+                        <canvas id="crowdDensityChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="drone-landscape" class="mb-12">
+            <h3 class="text-3xl font-bold mb-4 border-b-2 border-primary-blue pb-2">Bay Area Drone Landscape</h3>
+            <p class="text-lg text-gray-700 mb-6 max-w-4xl">
+                The Bay Area already possesses one of the most saturated civilian drone airspaces in the world. Commercial use (delivery, inspection, media) is widespread, alongside heavy recreational use. This high "noise" level of legitimate activity makes it significantly harder to detect anomalous or malicious UAS without sophisticated filtering.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h4 class="text-2xl font-semibold mb-4 text-primary-blue">Current Bay Area UAS Activity</h4>
+                    <p class="text-gray-700 mb-4">
+                        The overwhelming majority of drone flights are legitimate. A C-UAS system must be able to differentiate between a hobbyist, a registered commercial delivery drone, and a genuine threat in real-time.
+                    </p>
+                    <div class="chart-container">
+                        <canvas id="droneUsageChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h4 class="text-2xl font-semibold mb-4 text-primary-blue">Analysis of Airspace "Clutter"</h4>
+                    <p class="text-gray-700 mb-4">
+                        This high volume of "clutter" is the primary challenge for C-UAS detection systems.
+                    </p>
+                    <ul class="space-y-3 text-gray-700">
+                        <li class="flex items-center">
+                            <span class="text-accent-green font-bold text-lg w-28">Commercial:</span>
+                            <span>High-frequency flights for delivery, construction, and real estate. Often autonomous and registered.</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-accent-yellow font-bold text-lg w-28">Recreational:</span>
+                            <span>High volume of hobbyist flights in parks and open spaces, often non-registered.</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-primary-blue font-bold text-lg w-28">Public Safety:</span>
+                            <span>Police and Fire departments (SFPD, SJPD) use drones, requiring a "blue-on-blue" deconfliction registry.</span>
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-accent-red font-bold text-lg w-28">Illicit/Uncued:</span>
+                            <span>Small percentage, but represents the core threat. Includes unauthorized surveillance, contraband, or weaponized platforms.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="threat-matrix" class="mb-12">
+            <h3 class="text-3xl font-bold mb-4 border-b-2 border-primary-blue pb-2">The C-UAS Threat Matrix</h3>
+            <p class="text-lg text-gray-700 mb-6 max-w-4xl">
+                The threat is not monolithic. It ranges from the "clueless" operator unaware of a Temporary Flight Restriction (TFR) to a "coordinated" attack by a determined adversary. The risk is a combination of operator intent and drone capability.
+            </p>
+            
+
+            <div class="bg-white p-6 rounded-lg shadow-md overflow-x-auto">
+                <h4 class="text-2xl font-semibold mb-4 text-primary-blue">Threat Actor vs. Intent</h4>
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Threat Actor</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Typical Intent</th>
+                            <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Primary Risk</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200">
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Clueless / Careless</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-gray-600">Unaware of TFR, trying to get footage.</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-gray-600">Accidental airspace violation, disruption.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Curious / Nuisance</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-gray-600">Testing security, harassing athletes.</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-gray-600">Surveillance, operational disruption, panic.</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-gray-900">Criminal Enterprise</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-gray-600">Contraband delivery, unauthorized media sales.</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-gray-600">Illicit activity, media rights infringement.</td>
+                        </tr>
+                        <tr class="bg-red-50">
+                            <td class="px-6 py-4 whitespace-nowrap font-medium text-accent-red">Coordinated Attack</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-gray-600">Terrorism, targeted kinetic attack, swarming.</td>
+                            <td class="px-6 py-4 whitespace-nowrap text-gray-600">Mass casualty, infrastructure damage, panic.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="defense-layers" class="mb-12">
+            <h3 class="text-3xl font-bold mb-4 border-b-2 border-primary-blue pb-2">Layered Defense-in-Depth</h3>
+            <p class="text-lg text-gray-700 mb-6 max-w-4xl">
+                No single technology can solve the C-UAS problem. A layered "sensor-fused" approach is mandatory, combining multiple detection methods to build a high-fidelity air picture. This approach, common at SEAR-1 events, fuses data from RF, radar, and optical sensors to detect, identify, and track targets.
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h4 class="text-2xl font-semibold mb-4 text-primary-blue">Detection Technology Comparison</h4>
+                    <p class="text-gray-700 mb-4">
+                        Each detection method has trade-offs. RF detection is excellent for identifying known protocols (like DJI) but misses silent, autonomous drones. Radar can see all targets but suffers from urban "clutter." EO/IR cameras are vital for visual confirmation but have a narrower field of view.
+                    </p>
+                    <div class="chart-container">
+                        <canvas id="detectionRadarChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h4 class="text-2xl font-semibold mb-4 text-primary-blue">Mitigation & Interdiction</h4>
+                    <p class="text-gray-700 mb-4">
+                        Interdiction authority is strictly limited to federal agencies (DHS, FBI). Mitigation options are high-risk in urban areas.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-2xl mr-3">📡</span>
+                            <div>
+                                <h5 class="font-bold text-lg">RF Jamming (Electronic Attack)</h5>
+                                <p class="text-gray-600">Disrupts drone command/control or GPS. High risk of collateral damage to public comms (WiFi, cell) and GPS. Federally restricted.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-2xl mr-3">🗺️</span>
+                            <div>
+                                <h5 class="font-bold text-lg">GPS Spoofing (Electronic Attack)</h5>
+                                <p class="text-gray-600">Tricks the drone's navigation to a safe "geofenced" landing zone. Also federally restricted and complex.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-2xl mr-3">🕸️</span>
+                            <div>
+                                <h5 class="font-bold text-lg">Kinetic Solutions (Nets, etc.)</h5>
+                                <p class="text-gray-600">Drone-nets, projectiles. Extremely high collateral damage risk (falling debris) over dense crowds. Last resort.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="authority-flow" class="mb-12">
+            <h3 class="text-3xl font-bold mb-4 border-b-2 border-primary-blue pb-2">Authority & Response Protocol</h3>
+            <p class="text-lg text-gray-700 mb-6 max-w-4xl">
+                A clear chain of command is critical. The FAA owns the airspace. DHS and the FBI have the legal authority for C-UAS interdiction at national security events. Local PD (SFPD, SJPD, SCPD) provide ground-level response but cannot unilaterally engage aerial threats.
+            </p>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <h4 class="text-2xl font-semibold mb-6 text-primary-blue text-center">C-UAS Response Flowchart</h4>
+                <div class="flex flex-col md:flex-row justify-around items-center space-y-4 md:space-y-0 md:space-x-2">
+                    
+                    <div class="flex flex-col items-center text-center p-4 rounded-lg bg-gray-50 w-full md:w-1/5">
+                        <div class="text-4xl mb-2">📡</div>
+                        <h5 class="text-lg font-bold">DETECT</h5>
+                        <p class="text-sm text-gray-600">RF, Radar, or Optical sensor picks up an anomaly.</p>
+                    </div>
+
+                    <div class="text-3xl font-bold text-primary-blue transform rotate-90 md:rotate-0">&rarr;</div>
+                    
+                    <div class="flex flex-col items-center text-center p-4 rounded-lg bg-gray-50 w-full md:w-1/5">
+                        <div class="text-4xl mb-2">👁️</div>
+                        <h5 class="text-lg font-bold">IDENTIFY</h5>
+                        <p class="text-sm text-gray-600">Sensor data is fused. Is it a bird, a plane, or a drone? Is it friendly (blue)?</p>
+                    </div>
+
+                    <div class="text-3xl font-bold text-primary-blue transform rotate-90 md:rotate-0">&rarr;</div>
+
+                    <div class="flex flex-col items-center text-center p-4 rounded-lg bg-gray-50 w-full md:w-1/5">
+                        <div class="text-4xl mb-2">🎯</div>
+                        <h5 class="text-lg font-bold">TRACK</h5>
+                        <p class="text-sm text-gray-600">Build a persistent track. Predict vector, speed, and potential target.</p>
+                    </div>
+
+                    <div class="text-3xl font-bold text-primary-blue transform rotate-90 md:rotate-0">&rarr;</div>
+
+                    <div class="flex flex-col items-center text-center p-4 rounded-lg bg-red-50 border-accent-red border-2 w-full md:w-1/5">
+                        <div class="text-4xl mb-2">🛑</div>
+                        <h5 class="text-lg font-bold text-accent-red">MITIGATE</h5>
+                        <p class="text-sm text-gray-600">Federal authority makes "go/no-go" decision on electronic or kinetic interdiction.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-primary-dark text-white text-center p-6 mt-12 rounded-t-lg">
+        <p class="text-gray-400">This infographic is an analysis for planning and discussion purposes. All data is illustrative based on open-source research.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const colors = {
+                dark: '#073B4C',
+                blue: '#118AB2',
+                green: '#06D6A0',
+                yellow: '#FFD166',
+                red: '#FF6B6B',
+                gray: '#6B7280'
+            };
+
+            const sharedTooltipCallback = {
+                plugins: {
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                  return label.join(' ');
+                                } else {
+                                  return label;
+                                }
+                            }
+                        }
+                    }
+                }
+            };
+
+            function wrapLabel(str, maxWidth) {
+                if (str.length <= maxWidth) {
+                    return str;
+                }
+                let words = str.split(' ');
+                let lines = [];
+                let currentLine = '';
+                for (let i = 0; i < words.length; i++) {
+                    let word = words[i];
+                    let testLine = currentLine.length > 0 ? currentLine + ' ' + word : word;
+                    if (testLine.length > maxWidth) {
+                        lines.push(currentLine);
+                        currentLine = word;
+                    } else {
+                        currentLine = testLine;
+                    }
+                }
+                lines.push(currentLine);
+                return lines;
+            }
+
+            const crowdDensityCtx = document.getElementById('crowdDensityChart');
+            if (crowdDensityCtx) {
+                const crowdLabels = [
+                    "Levi's Stadium", 
+                    wrapLabel('San Francisco Fan Festival', 16), 
+                    wrapLabel('San Jose Fan Festival', 16), 
+                    wrapLabel('Team Base Camp Zone', 16)
+                ];
+                new Chart(crowdDensityCtx, {
+                    type: 'bar',
+                    data: {
+                        labels: crowdLabels,
+                        datasets: [{
+                            label: 'Estimated Peak Crowd',
+                            data: [70000, 50000, 30000, 5000],
+                            backgroundColor: [colors.red, colors.yellow, colors.yellow, colors.blue],
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                ticks: {
+                                    callback: function(value) {
+                                        return value / 1000 + 'k';
+                                    }
+                                }
+                            }
+                        },
+                        ...sharedTooltipCallback
+                    }
+                });
+            }
+
+            const droneUsageCtx = document.getElementById('droneUsageChart');
+            if (droneUsageCtx) {
+                new Chart(droneUsageCtx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['Commercial', 'Recreational', 'Public Safety', 'Illicit / Uncued'],
+                        datasets: [{
+                            data: [40, 35, 15, 10],
+                            backgroundColor: [colors.green, colors.yellow, colors.blue, colors.red],
+                            borderColor: '#ffffff',
+                            borderWidth: 2
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        cutout: '60%',
+                        ...sharedTooltipCallback
+                    }
+                });
+            }
+
+            // The riskBubbleChart section is removed as per your request.
+
+            const detectionRadarCtx = document.getElementById('detectionRadarChart');
+            if (detectionRadarCtx) {
+                new Chart(detectionRadarCtx, {
+                    type: 'radar',
+                    data: {
+                        labels: ['Detection Range', 'Accuracy (Low Clutter)', 'Urban Performance', 'Cost', 'Passive (Covert)'],
+                        datasets: [
+                            {
+                                label: 'RF Detection',
+                                data: [8, 7, 6, 7, 10],
+                                fill: true,
+                                backgroundColor: colors.blue + '80',
+                                borderColor: colors.blue,
+                                pointBackgroundColor: colors.blue
+                            },
+                            {
+                                label: 'Radar',
+                                data: [9, 8, 4, 9, 3],
+                                fill: true,
+                                backgroundColor: colors.red + '80',
+                                borderColor: colors.red,
+                                pointBackgroundColor: colors.red
+                            },
+                            {
+                                label: 'EO/IR Camera',
+                                data: [6, 9, 7, 6, 8],
+                                fill: true,
+                                backgroundColor: colors.green + '80',
+                                borderColor: colors.green,
+                                pointBackgroundColor: colors.green
+                            }
+                        ]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: {
+                            r: {
+                                beginAtZero: true,
+                                max: 10,
+                                pointLabels: {
+                                    font: { size: 10 }
+                                }
+                            }
+                        },
+                        ...sharedTooltipCallback
+                    }
+                });
+            }
+
+        });
+    </script>
+</body>
+</html>
